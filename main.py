@@ -71,7 +71,7 @@ def display_preview_data(df : pd.DataFrame, save_image: bool):
 
     # Create the chart object and set the dataset to use
     fig, ax = plt.subplots(figsize=(20, 10), dpi=96)
-    ax.set_ylabel("Water Usage Effectiveness")
+    ax.set_ylabel("Power Usage Effectiveness")
     sns.lineplot(data = df, x="Year", y=TARGET_COLUMN, ax=ax )
 
     # set the layout, we use tight to save some space
